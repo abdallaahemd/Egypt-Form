@@ -1,0 +1,63 @@
+html {
+    background-image: url('./pyramids.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+body {
+    background: rgba(255, 255, 255, 0.74);
+    width: 90%;
+    max-width: 800px;
+    margin: 50px auto;
+    font-family: 'raleway';
+    padding: 20px;
+    border-radius: 10px q;
+
+}
+
+h1,
+p {
+    text-align: center;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin: 1em;
+}
+
+input,
+select {
+    display: block;
+    width: 100%;
+    font-size: 20px;
+    padding: 10px;
+    background-color: #fbfbfb;
+    border: solid 1px #ccc;
+    resize: vertical;
+    border-radius: 10px;
+}
+
+input[type=checkbox],
+input[type=radio] {
+    display: inline;
+    width: auto;
+}
+
+.inline-label {
+    display: inline;
+    width: auto;
+}
+
+.checkboxDiv {
+    padding: 10px;
+}
+
+option {
+    color: black;
+    background-color: white;
+}
+
+select {
+    color: indigo;
+}
